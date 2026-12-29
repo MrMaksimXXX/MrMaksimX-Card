@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MrMaksimX Card</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 8%,#292b35,#101117 45%,#08090d);color:#f5f6fa;font:16px system-ui,-apple-system,sans-serif}
+main{max-width:520px;margin:auto;padding:26px 18px 40px}.top{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 28px}.brand{font-weight:800;letter-spacing:.08em}.pill{font-size:11px;color:#aaa;border:1px solid #343640;border-radius:30px;padding:7px 10px}
+.card{position:relative;overflow:hidden;border-radius:25px;padding:24px 22px 20px;min-height:225px;background:linear-gradient(135deg,#30323a,#17191f 45%,#08090d);border:1px solid #555862;box-shadow:0 20px 55px #0009,inset 0 1px #ffffff22}
+.cardhead,.cardfoot{display:flex;justify-content:space-between;align-items:center}.label,.sub{font-size:10px;letter-spacing:.16em;color:#aeb0b8}.chip{width:42px;height:31px;border:1px solid #a7a9b0;border-radius:8px;background:linear-gradient(135deg,#777984,#252730)}
+.balance{margin:32px 0 25px}.amount{font-size:35px;font-weight:750}.currency{font-size:16px;color:#c3c5cc}.owner{font-weight:650;letter-spacing:.06em}h2{font-size:17px;margin:27px 2px 12px}
+.actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}button{background:#191b22;border:1px solid #30323b;color:#f5f6fa;border-radius:15px;padding:16px 12px;text-align:left;font:inherit}button b{display:block;font-size:14px;margin-top:7px}.symbol{font-size:20px}
+.qrbox{margin-top:12px;background:#fff;border-radius:18px;padding:16px;text-align:center;color:#111}.qrbox img{width:190px;height:190px;max-width:100%;image-rendering:pixelated}.qrbox a{display:block;color:#1769d2;font-size:13px;overflow-wrap:anywhere;margin-top:8px}
+.history{background:#15171d;border:1px solid #292b33;border-radius:15px;padding:15px;color:#a9abb4;font-size:13px}.note{font-size:12px;line-height:1.5;color:#9296a1;margin:18px 2px}#toast{color:#c6c8cf;font-size:12px;min-height:18px;margin-top:12px}
+</style></head><body><main>
+<header class="top"><div class="brand">MRX <span style="color:#999">CARD</span></div><div class="pill">VIRTUAL CARD</div></header>
+<section class="card"><div class="cardhead"><span class="label">MRX • MEMBER CARD</span><div class="chip"></div></div>
+<div class="balance"><div class="amount">⭐ 0 <span class="currency">Stars</span></div><div class="sub">ДЕМОНСТРАЦИОННЫЙ БАЛАНС</div></div>
+<div class="cardfoot"><div><div class="owner" id="owner">ВЛАДЕЛЕЦ КАРТЫ</div><div class="sub" style="margin-top:5px">MRX VIRTUAL</div></div><div style="font-size:27px">▦</div></div></section>
+<h2>Моя карта</h2><section class="actions">
+<button onclick="info('Пополнение Stars подключается через официальные платежи Telegram.')"><span class="symbol">⭐</span><b>Пополнить</b></button>
+<button onclick="info('Переводы между пользователями возможны только в поддерживаемых Telegram сценариях.')"><span class="symbol">↗</span><b>Переводы</b></button>
+<button onclick="document.getElementById('qrsection').scrollIntoView({behavior:'smooth'})"><span class="symbol">▦</span><b>Мой QR-код</b></button>
+<button onclick="info('История появится после подключения серверного учёта операций.')"><span class="symbol">◷</span><b>История</b></button>
+</section>
+<h2 id="qrsection">QR-код бота</h2><div class="qrbox"><img alt="QR-код для открытия MrMaksimX Card в Telegram" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARgAAAEYCAIAAAAI7H7bAAAFSklEQVR4nO3dsY5jKRBA0fFo/v+Xe5NNCdi9qMBzTtyyn92+IigBn5+fn1/A//N7+gHgGwgJAkKCgJAgICQICAkCQoKAkCAgJAgICQJCgoCQICAkCAgJAkKCgJAgICQICAkCQoKAkCAgJAgICQJCgsCf6oU+n0/1UketzvGrnv/0OYFT3/Pu53r997DLigQBIUFASBAQEgSEBAEhQUBIEMjmSCtT9y/tzjGm5iTVc57+vJVXfg+7rEgQEBIEhAQBIUFASBAQEgSEBIHjc6SV2/b/TM1hdudCp+chU9/Dbb+HXVYkCAgJAkKCgJAgICQICAkCQoLA2BzpNtU+n9Xfn547rUzNo/42ViQICAkCQoKAkCAgJAgICQJCgoA50n9UzZeq9z29D2dqn88rrEgQEBIEhAQBIUFASBAQEgSEBIGxOdJtc4mp+5RO38t0+ty5qX1Wt7EiQUBIEBASBIQEASFBQEgQEBIEjs+RXj8/bfe8u6m5zem/r7z+e1ixIkFASBAQEgSEBAEhQUBIEBASBLI50uv7SXaff+rzvjKHef33sMuKBAEhQUBIEBASBIQEASFBQEgQyOZIt+2HmTr/bdfUc972eU+fE3j692ZFgoCQICAkCAgJAkKCgJAgICQIjN2PtGt3DrA7T6ieZ+X08+w6/b5T9ylNfZ9WJAgICQJCgoCQICAkCAgJAkKCwGfqPpxq/8mu0/OHb/0+X7k3yX4keJiQICAkCAgJAkKCgJAgICQIHJ8j3eb0fpXT57Pd5vX5T8WKBAEhQUBIEBASBIQEASFBQEgQOH4/UqXaRzR1D09lah/R1Pcw9fy7rEgQEBIEhAQBIUFASBAQEgSEBIHj9yPdNmc4PYc5va/mtnufVl6Zs1WsSBAQEgSEBAEhQUBIEBASBIQEgbH7kVam5k63Pefp973tHLnT72s/EjxASBAQEgSEBAEhQUBIEBASBI7vR1qp5hin/35l6jmnzrVbue3cv5XT34MVCQJCgoCQICAkCAgJAkKCgJAgcN39SFPnyE3t57ntfqddU59rl/1I8AAhQUBIEBASBIQEASFBQEgQyOZI1Txh6vy60/uCbjP1f6nc9jxWJAgICQJCgoCQICAkCAgJAkKCQHY/0ivzn6l9RCu37S+67XuYOodwlxUJAkKCgJAgICQICAkCQoKAkCCQzZG23/hLzz2buq9p19R5erumfp+7rEgQEBIEhAQBIUFASBAQEgSEBIGx+5Gqc+Re38eyq/qep+ZCu16Zy1mRICAkCAgJAkKCgJAgICQICAkCY/uRbnPbuXm7vvX1d019/1YkCAgJAkKCgJAgICQICAkCQoLA2H6kKVP7kar7hV6fC1Xf222sSBAQEgSEBAEhQUBIEBASBIQEgWyOtPL6+W9T5+ztvu+uaq61+/rfyooEASFBQEgQEBIEhAQBIUFASBA4PkdaeWVecXof0dTrVE6/7yv7mqxIEBASBIQEASFBQEgQEBIEhASBsTnSK267B2nl9POcfv3dedTUeYArViQICAkCQoKAkCAgJAgICQJCgoA50r+qedGu0+fanb7vqPr7lWoedXq+Z0WCgJAgICQICAkCQoKAkCAgJAiMzZFuuz+nep7b9h2t3DY3W9l9zqnflRUJAkKCgJAgICQICAkCQoKAkCBwfI40dW/Prtuec+qcul1Tc61d9iPBA4QEASFBQEgQEBIEhAQBIUHgc9u+IHiRFQkCQoKAkCAgJAgICQJCgoCQICAkCAgJAkKCgJAgICQICAkCQoKAkCAgJAgICQJCgoCQICAkCAgJAkKCgJAg8A+BZDBj07ez2QAAAABJRU5ErkJggg=="><a href="https://t.me/MrMaksimXCard_bot">https://t.me/MrMaksimXCard_bot</a></div>
+<h2>Последние операции</h2><div class="history">Пока операций нет.</div>
+<p class="note">Демонстрационный интерфейс: он не хранит деньги и не переводит Stars. QR-код открывает Telegram-бота. Для настоящих платежей и баланса нужны серверная часть и официальная интеграция Telegram.</p><div id="toast" role="status"></div>
+</main><script>
+const tg=window.Telegram?.WebApp;if(tg){tg.ready();tg.expand();const n=tg.initDataUnsafe?.user?.first_name;if(n)document.getElementById('owner').textContent=n.toLocaleUpperCase();}
+function info(s){document.getElementById('toast').textContent=s;}
+</script></body></html>
